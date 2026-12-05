@@ -1,0 +1,9 @@
+[gcode_macro M73]
+rename_existing: M73.1
+gcode:
+    # Catch parameters: P = percentage
+    {% set P = params.P|default(-1)|int %}
+    {% if P >= 0 %}
+        # Updates the internal Klipper status queried by the app
+        M117 Progress: {P}%
+    {% endif %}
