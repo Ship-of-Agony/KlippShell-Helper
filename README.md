@@ -1,8 +1,10 @@
-# KlippShell Helper Suite 2.0 – Windows Companion & ADB Manager
+# KlippShell Helper Suite 2.0 – (ADB Manager)
 
 **🖼️ Note:** If the progress bar is missing in KlippShell4Creality, add the `[gcode_macro M73]` configuration to the bottom of your `printer.cfg` file. This ensures the generic Benchy model in the preview is replaced by your currently printing file.
 
-A modern, multi-language Windows desktop companion (GUI + Batch backend) designed to set up, manage, and unlock system features for the [KlippShell4Creality](https://github.com/Ship-of-Agony/KlippShell4Creality) application on **Android TV, Google TV, Fire TV, smartphones, and tablets** via ADB.
+You can find this here: [gcode_macro.M73.txt](https://github.com/Ship-of-Agony/KlippShell-Helper/releases/download/2.0.0.0/gcode_macro.M73.txt)
+
+**A modern, multi-language Windows desktop companion (GUI + Batch backend) designed to set up, manage, and unlock system features for the [KlippShell4Creality](https://github.com/Ship-of-Agony/KlippShell4Creality) application on **Android TV, Google TV, Fire TV, smartphones, and tablets** via ADB.**
 
 This helper suite belongs to the **[KlippShell4Creality Project](https://github.com/Ship-of-Agony/KlippShell4Creality)** developed by **Ship of Agony LABs**.
 
