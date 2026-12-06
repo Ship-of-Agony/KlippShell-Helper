@@ -1,12 +1,25 @@
-# KlippShell Helper Suite 2.0 – (ADB Manager)
+<div align="center">
 
-**🖼️ Note:** If the progress bar is missing in KlippShell4Creality, add the `[gcode_macro M73]` configuration to the bottom of your `printer.cfg` file. This ensures the generic Benchy model in the preview is replaced by your currently printing file.
+# KlippShell Helper Suite 2.0 – ADB Manager
 
-You can find this here: [gcode_macro.M73.txt](https://github.com/Ship-of-Agony/KlippShell-Helper/releases/download/2.0.0.0/gcode_macro.M73.txt)
+A modern, multi-language Windows desktop companion (GUI + Batch backend) designed to set up, manage, and unlock system features for **[KlippShell4Creality](https://github.com/Ship-of-Agony/KlippShell4Creality)** on **Android TV, Google TV, Fire TV, smartphones, and tablets** via ADB.
 
-**A modern, multi-language Windows desktop companion (GUI + Batch backend) designed to set up, manage, and unlock system features for the [KlippShell4Creality](https://github.com/Ship-of-Agony/KlippShell4Creality) application on **Android TV, Google TV, Fire TV, smartphones, and tablets** via ADB.**
+Part of the **[KlippShell4Creality Project](https://github.com/Ship-of-Agony/KlippShell4Creality)** by **Ship of Agony LABs**
 
-This helper suite belongs to the **[KlippShell4Creality Project](https://github.com/Ship-of-Agony/KlippShell4Creality)** developed by **Ship of Agony LABs**.
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+<br>
+
+<img src="assets/Screenshot.png" alt="KlippShell Helper Screenshot" width="780">
+
+</div>
+
+<br>
+
+> [!TIP]
+> **Missing Progress Bar in KlippShell4Creality?**  
+> Add the `[gcode_macro M73]` configuration to the bottom of your `printer.cfg` file so the generic Benchy preview model is replaced by your currently printing file.  
+> 📥 **Download ready-to-use macro:** [gcode_macro.M73.txt](https://github.com/Ship-of-Agony/KlippShell-Helper/releases/download/2.0.0.0/gcode_macro.M73.txt)
 
 ---
 
